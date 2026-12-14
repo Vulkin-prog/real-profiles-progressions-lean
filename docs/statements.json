@@ -1,0 +1,447 @@
+[
+  {
+    "env": "theorem",
+    "source": "sections/u3.tex",
+    "start": 34,
+    "end": 46,
+    "labels": [
+      "u3:main",
+      "u3:bound"
+    ],
+    "caption": "Sharp real bound and equality",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 5,
+    "number": "Theorem 2.1",
+    "sha256": "220b1ec411be67108e189512ac492e3556a92078956cd1ef28c8a7baa052fdd5"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/u3.tex",
+    "start": 55,
+    "end": 73,
+    "labels": [
+      "u3:autocorrelation",
+      "u3:tail",
+      "u3:thirdmoment"
+    ],
+    "caption": "Upper tails of a real autocorrelation",
+    "refs": [
+      "u3:tail"
+    ],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 6,
+    "number": "Lemma 2.2",
+    "sha256": "e956d14719515829d723f11ba93544f83defc03b235c482480be08758c594d15"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/u3.tex",
+    "start": 140,
+    "end": 158,
+    "labels": [
+      "u3:u2",
+      "u3:u2bound"
+    ],
+    "caption": "A mean-sensitive \\(U^2\\) bound",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 7,
+    "number": "Lemma 2.3",
+    "sha256": "f68b3505933bfcfae8128de036e0b990034f2235f621614da522667dcfecb35e"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/u3.tex",
+    "start": 286,
+    "end": 294,
+    "labels": [
+      "u3:doubling",
+      "u3:doublingineq"
+    ],
+    "caption": "The steps \\(r,2r,4r\\)",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 9,
+    "number": "Lemma 2.4",
+    "sha256": "dddfa6e5ea9c2b3951fc594ae783c6d4544664475b410ef4b4bdfa0247ba8831"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/u3.tex",
+    "start": 325,
+    "end": 342,
+    "labels": [
+      "u3:horizontal",
+      "u3:horizontalnorm",
+      "u3:limitlaw"
+    ],
+    "caption": "Concentration on Kronecker near equality",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 9,
+    "number": "Lemma 2.5",
+    "sha256": "a8e90de5f9995fc2e439d2b0e2a8b7f7e64c028e3f76dcc7426a6ca2f1b230e9"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/u3.tex",
+    "start": 481,
+    "end": 495,
+    "labels": [
+      "u3:stability"
+    ],
+    "caption": "Uniform stability",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 11,
+    "number": "Theorem 2.6",
+    "sha256": "b0a469cb42e933dc5cabe6b30115753f4b9a9cfb69611150f93e2bd115b4ce1a"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/u3.tex",
+    "start": 505,
+    "end": 556,
+    "labels": [
+      "u3:fouriercompactness",
+      "u3:compactweak",
+      "u3:compactmass",
+      "u3:compactcube",
+      "u3:compactlift"
+    ],
+    "caption": "Fourier compactness on connected groups",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 11,
+    "number": "Lemma 2.7",
+    "sha256": "350d8d2499afe5a4130830db68be40a8900f1368f0bc48b8a1c02c582ccc6936"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/arcs.tex",
+    "start": 23,
+    "end": 45,
+    "labels": [
+      "arc:main",
+      "arc:phasegap"
+    ],
+    "caption": "Classification for four semicircle signs",
+    "refs": [
+      "arc:average"
+    ],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 14,
+    "number": "Theorem 3.1",
+    "sha256": "8f621659746bc2742cd92552915ef3b9a0dd3fad2f34d15a81984537b667d4c3"
+  },
+  {
+    "env": "corollary",
+    "source": "sections/arcs.tex",
+    "start": 382,
+    "end": 397,
+    "labels": [
+      "arc:nearU3",
+      "arc:L1distance"
+    ],
+    "caption": "A consequence of individual near extremality",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 18,
+    "number": "Corollary 3.2",
+    "sha256": "695a7a57b69ea54fa5bea0cc865af4a3191534a0d29a775469c6fe201cfe13cf"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/central.tex",
+    "start": 32,
+    "end": 44,
+    "labels": [
+      "central:rearrangement",
+      "central:localbounds"
+    ],
+    "caption": "The real four-function rearrangement",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 19,
+    "number": "Lemma 4.1",
+    "sha256": "b5a910e91b2f064f186b5137f191362521070cb343879406cd8e634b193b5099"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/central.tex",
+    "start": 116,
+    "end": 129,
+    "labels": [
+      "central:disintegration",
+      "central:globalbounds"
+    ],
+    "caption": "Central disintegration of a four-term average",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 20,
+    "number": "Lemma 4.2",
+    "sha256": "06cb3038c7b785c1561a65f6b94b6757ca9e0e00e3c49893b4b2394b0be14762"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/central.tex",
+    "start": 207,
+    "end": 224,
+    "labels": [
+      "central:realization"
+    ],
+    "caption": "Prescribed horizontal functions",
+    "refs": [
+      "central:globalbounds"
+    ],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 21,
+    "number": "Theorem 4.3",
+    "sha256": "421a247c1d60f5c1e52d3edc6b9b85a87c5da75b2f40635ec14deee63d6f385a"
+  },
+  {
+    "env": "corollary",
+    "source": "sections/central.tex",
+    "start": 318,
+    "end": 338,
+    "labels": [
+      "central:amplitude",
+      "central:M"
+    ],
+    "caption": "Semicircle horizontal projections",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 22,
+    "number": "Corollary 4.5",
+    "sha256": "19b48b88846ef53ff813caf19c30e7902dd1956fc93ee582f26020e4e079e11f"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/envelopes.tex",
+    "start": 107,
+    "end": 122,
+    "labels": [
+      "env:convex",
+      "env:convexbound"
+    ],
+    "caption": "The convex boundary",
+    "refs": [
+      "env:Dd"
+    ],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 25,
+    "number": "Theorem 5.1",
+    "sha256": "970f81176e5d0417cc7400270e0dc7909ede16d60233151724454a9702e1404e"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/envelopes.tex",
+    "start": 138,
+    "end": 145,
+    "labels": [
+      "env:clipmin"
+    ],
+    "caption": "Clipping against a decreasing function",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 25,
+    "number": "Lemma 5.2",
+    "sha256": "c4a0bcf9e76aa83210e5965a63159e4a2d021e6250e61a1913b9845d2b82f279"
+  },
+  {
+    "env": "corollary",
+    "source": "sections/envelopes.tex",
+    "start": 247,
+    "end": 260,
+    "labels": [
+      "env:factor",
+      "env:factorbound",
+      "env:weighted"
+    ],
+    "caption": "",
+    "refs": [
+      "env:Dd"
+    ],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 26,
+    "number": "Corollary 5.3",
+    "sha256": "93a3d2ea65177cd128d2a85c793adb8a82670ff5184edc191ad381117f61c5b6"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/envelopes.tex",
+    "start": 308,
+    "end": 328,
+    "labels": [
+      "env:nonconvex",
+      "env:left",
+      "env:right"
+    ],
+    "caption": "The boundary before mixing",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 27,
+    "number": "Theorem 6.1",
+    "sha256": "114ba3bf54e733a08dda07aa8e9c2df90389681db08b195ce18b6d6270bdd4ba"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/envelopes.tex",
+    "start": 369,
+    "end": 372,
+    "labels": [
+      "env:widen"
+    ],
+    "caption": "Widening at a fixed mean",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 28,
+    "number": "Lemma 6.2",
+    "sha256": "65f8c8dfe2fc3886623fe9c84c8bf3b60c7cd164007b84409c8f62f4f2a3dc66"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/envelopes.tex",
+    "start": 475,
+    "end": 483,
+    "labels": [
+      "env:separation",
+      "env:gap"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 30,
+    "number": "Theorem 6.3",
+    "sha256": "6492e3a955c0c6b508086528e79907683d816ed4fa76a053d7861953ada3ba70"
+  },
+  {
+    "env": "corollary",
+    "source": "sections/envelopes.tex",
+    "start": 531,
+    "end": 541,
+    "labels": [
+      "env:integratedgap"
+    ],
+    "caption": "Integration over actual common fibres",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 30,
+    "number": "Corollary 6.4",
+    "sha256": "d54a479dae092f781ebc7def778bc3cb4beba5c82808eb784befc7aa5aa19cce"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/nonrigidity.tex",
+    "start": 23,
+    "end": 39,
+    "labels": [
+      "nonrigid:identity",
+      "eq:nonrigid:identity",
+      "eq:nonrigid:diagonal"
+    ],
+    "caption": "Exact deformation identity",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 31,
+    "number": "Theorem 7.1",
+    "sha256": "aad204ac6cd90d30caa00a9d6b471306edc3a9295241426496369cf9c7f789c0"
+  },
+  {
+    "env": "proposition",
+    "source": "sections/nonrigidity.tex",
+    "start": 81,
+    "end": 92,
+    "labels": [
+      "nonrigid:sector",
+      "eq:nonrigid:stability"
+    ],
+    "caption": "Stability inside the deformation sector",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 32,
+    "number": "Proposition 7.2",
+    "sha256": "d8c2d4f97690b11a684cb77b962896481f1ffdc4b8a76ab9c544c4cc90e525ae"
+  },
+  {
+    "env": "corollary",
+    "source": "sections/interfaces.tex",
+    "start": 12,
+    "end": 25,
+    "labels": [
+      "interface:sevenamplitude",
+      "interface:sevenM"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 32,
+    "number": "Corollary 8.1",
+    "sha256": "75dd66c9d3b8d8d40a0b11203a99c12293fd3308a6c0546444c5327074e12629"
+  },
+  {
+    "env": "proposition",
+    "source": "sections/interfaces.tex",
+    "start": 61,
+    "end": 75,
+    "labels": [
+      "interface:triples",
+      "interface:triplebound"
+    ],
+    "caption": "Incompatible equalities on two adjacent triples",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 33,
+    "number": "Proposition 8.2",
+    "sha256": "07962f3ecb18815c747cc302cac1e986fdb920a56b94425ae7a760e0facdf184"
+  },
+  {
+    "env": "lemma",
+    "source": "sections/boolean.tex",
+    "start": 18,
+    "end": 27,
+    "labels": [
+      "env:torsionfinite",
+      "env:finitecertificate"
+    ],
+    "caption": "Five-point certificate",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 35,
+    "number": "Lemma 9.1",
+    "sha256": "9766e5054b05cb0dbd101a47424662b6f6a8a1aa303f89450fabbc86750f5354"
+  },
+  {
+    "env": "proposition",
+    "source": "sections/boolean.tex",
+    "start": 83,
+    "end": 89,
+    "labels": [
+      "env:torsiontransfer",
+      "env:torsionbound"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 36,
+    "number": "Proposition 9.2",
+    "sha256": "0ddb3bdacb6c75573cd32cbfdb05fff3f63963b0ccdca05913615d81bf3b47ef"
+  },
+  {
+    "env": "theorem",
+    "source": "sections/boolean.tex",
+    "start": 147,
+    "end": 159,
+    "labels": [
+      "env:booleanmargin",
+      "env:booleanbound"
+    ],
+    "caption": "Boolean profile margins",
+    "refs": [],
+    "pdf": "real-profiles-on-arithmetic-progressions.pdf",
+    "page": 36,
+    "number": "Theorem 9.3",
+    "sha256": "6d77e41ded8e0550cc8923263537944354b44210cf8c4dcfaa5940849553e5f2"
+  }
+]

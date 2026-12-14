@@ -1,0 +1,25 @@
+{
+  "id": 24443242,
+  "title": "Sharp inequalities and stability for real profiles on arithmetic progressions",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24443242",
+  "conceptdoi": "10.5281/zenodo.24443241",
+  "publication_date": "2026-11-22",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "real-profiles-on-arithmetic-progressions.pdf",
+      "url": "https://zenodo.org/api/records/24443242/files/real-profiles-on-arithmetic-progressions.pdf/content",
+      "size": 390551,
+      "checksum": "md5:879a906cc5382416e6d9cb5823dd6ee2",
+      "sha256": "a1f767a90d97bc0ef14107ba2b344967bdbda15c5b7679a59c410b517d85680a"
+    },
+    {
+      "filename": "real-profiles-on-arithmetic-progressions-sources.zip",
+      "url": "https://zenodo.org/api/records/24443242/files/real-profiles-on-arithmetic-progressions-sources.zip/content",
+      "size": 187581,
+      "checksum": "md5:eda91ffe607d4bc16030903268b88b48",
+      "sha256": "a74aeeeb93c0aa068f3467b9e154f7022b4467d7ae6dde831256de1502e69093"
+    }
+  ]
+}
