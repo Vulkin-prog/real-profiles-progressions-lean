@@ -1,0 +1,2471 @@
+{
+  "RealProfiles.Q": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.Results.absolute_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.absolute_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.absolute_third": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.ball_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.cap_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.cap_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.cap_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.concentration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.corr_abs_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.corr_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.corr_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.derivative_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.design": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.design_optimal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.doubling_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.doubling_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.doubling_slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.dual_weights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.eight_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.eight_steps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.energy_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.exact_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.extremal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.half_edges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.hits_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.horizontal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.iterated_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.kneser_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.lag_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.lag_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.law_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.law_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.local_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.local_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.mean_U2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.mean_overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.orbit_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.passage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.prefix_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.projected_correlation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.quadratic_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.recursive_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.removed_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.second_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.second_recursion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.second_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.semi_covers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.sharp_U2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.sharp_U3": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.sign_ae": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.signed_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.square_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.third_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.uniform_doubling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.upper_tails": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.wiener": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.witness_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.Results.witness_sums": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.U2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.U3": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cubes.lean",
+    "kind": "def"
+  },
+  "RealProfiles.absolute_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Edges.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.absolute_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Absolute.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.absolute_third": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Absolute.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.absolute_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Bounds.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.adjacent_type": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Torsion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.aggregate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.anti": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.anti.step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "def"
+  },
+  "RealProfiles.av_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_const": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_displace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_jensen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Distortion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_perturb": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Distortion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_stride": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Distortion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.av_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cesaro.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.balanced_type": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Torsion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.ballMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Layers.lean",
+    "kind": "def"
+  },
+  "RealProfiles.ball_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Balls.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.ball_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Balls.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.ball_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Layers.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.ball_not_full": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Edges.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.baseRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "def"
+  },
+  "RealProfiles.baseShift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.base_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.base_rec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Layers.lean",
+    "kind": "def"
+  },
+  "RealProfiles.cap_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/DoubleMean.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_empty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/CapScale.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Moment.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Layers.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/CapIntegral.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Layers.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_rescale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/CapScale.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/CapScale.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/CapSecond.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cap_tangent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Slope.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.centered": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.choose_spin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Triangle.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.compare_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TransferMatrix.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.compare_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TransferMatrix.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.concentration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Consequences.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Correlation.lean",
+    "kind": "def"
+  },
+  "RealProfiles.corr_abs_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Triangle.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Correlation.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Bounds.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Correlation.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Double.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Bounds.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Triangle.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Correlation.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.corr_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Bounds.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.covered_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Transform.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.covers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Eight.lean",
+    "kind": "def"
+  },
+  "RealProfiles.cube_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cubes.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.cube_tangent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Aggregate.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.defect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.derivative_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Uniform.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.derivative_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cubes.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.derivative_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cubes.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.design": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Design.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.design_optimal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Design.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.distance_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Concentration.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.double_preserving": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/DoubleMean.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.doubling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.doubling_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/DoubleMean.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.doubling_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Double.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.doubling_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Double.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.doubling_mean_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/DoubleMean.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.doubling_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Double.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.doubling_slope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Double.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.dual_weights": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/DualWeights.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.eight_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/FourTimes.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.eight_steps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Eight.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.endpoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.endpointMap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Balanced.lean",
+    "kind": "def"
+  },
+  "RealProfiles.endpoint_base": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Balanced.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.endpoint_odd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Torsion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.endpoint_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Balanced.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.endpoint_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Torsion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.energy_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Main.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.energy_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Energy.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.exact_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Law.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.extremal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Consequences.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.final_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/DualWalk.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.first_cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Slope.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.fold": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.fold_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Cubes.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.geom_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/ContinuousSpectrum.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.geom_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/ContinuousSpectrum.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.growth_at_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Edges.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.half_edges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Half.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.halve": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.hasCubicMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Recursion.lean",
+    "kind": "def"
+  },
+  "RealProfiles.hasSpectrum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Recursion.lean",
+    "kind": "def"
+  },
+  "RealProfiles.hits_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Split.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.horizontal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Horizontal.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.indicator_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Split.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.integrate_block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Eight.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.intertwines": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Quantitative.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.iterated_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Kneser.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.kneser_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Kneser.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.lag": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Projection.lean",
+    "kind": "def"
+  },
+  "RealProfiles.lag_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Steps.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.lag_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Steps.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.law_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/LimitLaw.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.law_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/LimitLaw.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.local_control": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Tails.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.local_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/LocalSign.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Law.lean",
+    "kind": "def"
+  },
+  "RealProfiles.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Margin.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.mass_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Layers.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.mean_U2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/SharpSquare.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.mean_overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Split.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.mesh_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Mesh.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.midRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "def"
+  },
+  "RealProfiles.midShift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.nearest_increment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Half.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.negligible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/ContinuousSpectrum.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Obstruction.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.oddWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TransferMatrix.lean",
+    "kind": "def"
+  },
+  "RealProfiles.orbit_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Orbit.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.pair_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/LocalSign.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.passage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Passing.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.positive_tests": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Balanced.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.pow_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Residual.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Residual.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.prefix_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Prefix.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.prefix_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Law.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.prodShift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.profile.absval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.comp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.folded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.paired": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Steps.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.profile.times": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Triangle.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.projected_correlation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Factor.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.projected_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Obstruction.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.projects": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Projection.lean",
+    "kind": "def"
+  },
+  "RealProfiles.pureRow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "def"
+  },
+  "RealProfiles.pure_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.pure_last": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Balanced.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.pure_rec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.pure_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TwoRows.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.quadratic_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Mesh.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.recursive_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Recursion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.removed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.removed_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Margin.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.residual_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Projection.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.second_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Energy.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.second_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/CapSecond.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.second_recursion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Second.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.second_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Second.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.semi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.semi_covers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/FourTimes.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.semi_increment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Half.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.semi_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Half.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.semi_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Half.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.sharp_U2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/SharpSquare.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.sharp_U3": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Main.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.shiftType": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Parameters.lean",
+    "kind": "def"
+  },
+  "RealProfiles.shifted_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Energy.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.sign_ae": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Concentration.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.sign_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/LocalSign.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.sign_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/FourTimes.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.sign_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Triangle.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.signed_edges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Mean.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.signed_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Mean.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.signed_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Edges.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.signed_triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Bounds.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.site": {
+    "axioms": [],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.site_ae": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.site_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.site_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.site_preserving": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.spectral_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Recursion.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.square_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Concentration.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.stepPair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Projection.lean",
+    "kind": "def"
+  },
+  "RealProfiles.third_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Main.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.transform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Transform.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.translate_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Orbit.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.truncated_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/CapIntegral.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.two_sites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Haar.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.uniform_doubling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Uniform.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.upper_tails": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Absolute.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.walk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Walk.lean",
+    "kind": "def"
+  },
+  "RealProfiles.walk_inc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Walk.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.walk_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/DualWalk.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.walk_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Walk.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.walk_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Walk.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Model.lean",
+    "kind": "def"
+  },
+  "RealProfiles.weight_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TransferMatrix.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.weight_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/TransferMatrix.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.wiener": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Wiener.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.with_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Quantitative.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Equality.lean",
+    "kind": "def"
+  },
+  "RealProfiles.witness_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Equality.lean",
+    "kind": "theorem"
+  },
+  "RealProfiles.witness_sums": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RealProfiles/Equality.lean",
+    "kind": "theorem"
+  }
+}

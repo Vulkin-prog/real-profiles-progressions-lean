@@ -1,9 +1,30 @@
 # Sharp inequalities and stability for real profiles on arithmetic progressions
 
-Lean 4 project for Brice Pouly’s [paper on Zenodo](https://doi.org/10.5281/zenodo.24443242). The target is a single Palomar record covering this paper.
+A Lean 4 project for Brice Pouly's [paper](https://doi.org/10.5281/zenodo.24443242), with a single [Palomar manifest](formalization.yaml) in preparation. **Partial formalization.** No submission or registry decision has been made.
 
-**Status — source mapping.** The [concordance](docs/concordance.md) locates 27 statement environments by PDF page and TeX file. The edition, archive and PDF digests are fixed in the [source manifest](docs/source.json). Run `python3 scripts/check_sources.py` to verify the release. There is no claim of Lean coverage or registry acceptance at this stage.
+## Main results
 
-The toolchain is [Lean 4.37.0-rc2](lean-toolchain), with Mathlib at the corresponding release candidate. The [research log](docs/findings.md) tracks changes to hypotheses, mathematical improvements, corrections and obstacles as proofs are developed.
+- [The compact bound](RealProfiles/Main.lean) proves the sharp numerical eighth-power estimate with two extra energy terms. [The second estimate](RealProfiles/SharpSquare.lean) uses a directly proved connected sumset inequality.
+- [The dynamical result](RealProfiles/Consequences.lean) is conditional on the stated rotation, projections, spectral representations and existence of the cubic limit. It gives quantitative concentration, with an error for the full family of interior tails.
+- [The four-step estimate](RealProfiles/FourTimes.lean) improves the constants 19 and 12 to **8** for every real profile. [A forty-sector example](RealProfiles/Equality.lean) gives exact equality.
+- [Optimal averaging of fifth-torsion shifts](RealProfiles/Design.lean) gives an improved [Walsh margin](RealProfiles/Margin.lean) conditional on the finite tests. The centred guarantee increases from 9/500 to at least 7/300 in every dimension.
 
-Software is licensed under [Apache-2.0](LICENSE). The paper and its headings retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenAI Codex (GPT-6) prepared the index and project files at the author’s request.
+The [research log](docs/findings.md) separates Lean results from the written arguments, external computations and pending parts. See the [27 source statements](docs/concordance.md) and [release digests](docs/source.json).
+
+## Reproducibility
+
+Use [Lean v4.37.0-rc2](lean-toolchain) and the locked [manifest](lake-manifest.json). Run the commands from the repository root.
+
+```sh
+lake exe cache get
+lake build
+python3 scripts/axioms.py
+lake comparator --paranoid --json
+python3 scripts/check_sources.py
+```
+
+The comparator requires the supported Linux sandbox and its verifier dependencies. The [independent statements](Challenge.lean) deliberately use the Palomar placeholder convention. The [proof entry point](Solution.lean) imports the mathematical library without those placeholders. All 62 selected statements passed the [local comparison](docs/comparator-report.json) and [Verso rendering check](docs/rendering.json). [Validation](docs/validation.json) records the SHA-256 digests and [axioms](docs/axioms.json) lists dependencies.
+
+For the separate CPU calculations, supply the exact Zenodo ZIP to `python3 -I scripts/diagnostics.py path/to/archive.zip`. This verifies its digest before running its Python verifiers and compiling the two C++ programs. Use Python 3.11 or newer and g++ with x86-64 POPCNT support. The [report](docs/diagnostics.json) includes exact checks of the new examples.
+
+Software is licensed under [Apache-2.0](LICENSE). The mathematical source and accompanying research notes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). OpenAI Codex (GPT-6) prepared the formalization, drafts and verification materials at the author's request.

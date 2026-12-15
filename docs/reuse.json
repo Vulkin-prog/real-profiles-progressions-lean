@@ -1,0 +1,12 @@
+{
+  "RealProfiles/Haar.lean": {
+    "git_blob": "968c8b0b547e1dd40796d6c74e54b32244451909",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/horizontal-progression-models-lean/blob/dab4d31630439f6c668036111dc34989953dde2e/HorizontalModels/Haar.lean"
+  },
+  "RealProfiles/Model.lean": {
+    "git_blob": "4b14aea579f82b3e017282c19c43ef54ccd23274",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/horizontal-progression-models-lean/blob/dab4d31630439f6c668036111dc34989953dde2e/HorizontalModels/Model.lean"
+  }
+}

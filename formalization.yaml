@@ -1,0 +1,76 @@
+version: v0.4
+project:
+  name: Sharp real U³ bounds and quantitative concentration
+  description: Connected sumsets, sharp real correlation bounds, a four-step sign inequality and concentration
+    in the real Host–Kra recursion. Optimal dimension-dependent design for the Walsh certificate.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.DS
+  - math.CA
+  - math.CO
+sources:
+- title: Sharp inequalities and stability for real profiles on arithmetic progressions
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24443242
+  type: paper
+  relationship: formalizes
+  location: Section 2, especially Theorem 2.1 and Lemmas 2.2 to 2.5, and the averaging argument in Theorem
+    9.3.
+  note: Partial. The compact numerical theorem and the improved four-step estimate are proved. The dynamical
+    theorem takes the factor, the spectral representation and existence of the iterated limit as data.
+    Classification by characters and later sections are outside the main results. The Section 9 optimization
+    is formalized for linear tests, with the transfer to these tests stated as a hypothesis.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Prove the sharp numerical bounds for real profiles, identify the exact spectral
+      inputs and quantify the loss off the horizontal factor.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: Compared with the deposited TeX. See docs/findings.md for the distinction between this formalization,
+    the additional mathematical argument and the exhaustive computations.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - Kneser for positive Borel summands is proved by a moving intersection argument. No inverse rearrangement
+    theorem is used.
+  - The fourth and eighth powers are called U2 and U3 on the compact group. The recursion uses the literal
+    iterated Cesaro limit hasCubicMean.
+  - Spectral data for F and all its multiplicative derivatives are hypotheses. The atomless Wiener lemma
+    and the transfer to all positive strides are proved.
+  - The upper tail bound covers all positive integral powers. The four-step coefficient is eight. The
+    new law estimate is quantitative and excludes the endpoints.
+  - The finite witness uses a forty-sector cyclic model. Passage to an irrational rotation is explained
+    separately.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/horizontal-progression-models-lean/tree/dab4d31630439f6c668036111dc34989953dde2e
+  relationship: adapts
+  note: 2 modules adapted. See docs/reuse.json for the precise file-level provenance.
