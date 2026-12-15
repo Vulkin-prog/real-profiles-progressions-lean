@@ -1,0 +1,274 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={Real correlations near the cubic bound}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Real profiles}\fancyhead[R]{\small\color{sea}Quantitative concentration}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/real-profiles-progressions-lean}
+\newcommand{\file}[1]{\href{\repo/blob/HASHHERE/RealProfiles/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+
+\newcommand{\loss}{\mathcal D}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\U}{\mathcal U}
+\newcommand{\doi}{\href{https://doi.org/10.5281/zenodo.24443242}{Pouly, \emph{Sharp inequalities and stability for real profiles on arithmetic progressions}}}
+\begin{document}
+\begin{center}
+ {\Large\bfseries\color{ink} Real correlations near the cubic bound\par}
+ \smallskip
+ {\large\color{ink}Quantitative concentration and rigidity on a circle\par}
+ \medskip
+ {\small Research note for Brice Pouly \quad$\cdot$\quad Drafted by OpenAI Codex (GPT-6)}
+\end{center}
+
+\noindent A centred real function that nearly attains the sharp $U^3$ bound must be close to its Kronecker projection. How close? The estimate below uses only three lags. It also gives an error for the distribution of the autocorrelation at every interior threshold. A separate four-step argument gives the sharp constant $8$ in the comparison with a half-circle sign.
+
+These results concern Section~2 of \doi. We use the
+\href{https://doi.org/10.4007/annals.2005.161.397}{Host--Kra recursion} on an invertible totally ergodic probability system $(X,\nu,T)$. Write $\pi:X\to K$ for its Kronecker rotation, $\theta$ for the increment and $\mu$ for Haar probability. The group is compact, metrizable, connected and abelian. Use real representatives in $[-1,1]$. For a centred observable $F$, put
+\[
+ f\circ\pi=\E(F\mid K),\quad M=\int f^2,\quad R(t)=\int f(x)f(x+t)\dd\mu(x),
+ \qquad e=\int R^2.
+\]
+The fourth and eighth powers of the two seminorms have different roles. Put $L=\|F\|_{U^3(T)}^8$ and $\delta=1/3-L$. Then $e=\|F\|_{U^2(T)}^4$.
+
+\begin{theorem}\label{main}
+For every such observable,
+\begin{align}
+ 2e(1-M)^4&\le\delta,\qquad 3e+\delta\ge 1/25000, \label{eq:a}\\
+ \Big(\int_X(F-f\circ\pi)^2\dd\nu\Big)^4&\le (1-M)^4\le62500\delta.\label{eq:b}
+\end{align}
+For $0<s<1$ and $0<h\le\min(s,1-s)$ one has
+\begin{equation}\label{eq:law}
+ \big|\mu\{|R|\ge1-s\}-3se\big|\le eh+\frac{2\delta}{s h^2}.
+\end{equation}
+\end{theorem}
+
+For fixed $s$, taking $h=\delta^{1/3}$ once it fits gives a uniform error of order $\delta^{1/3}$. If $e\to e_*$ along a sequence with $\delta\to0$, the laws tend to $(1-3e_*)\delta_0+3e_*\operatorname{Unif}[0,1]$. Indeed the interior tails determine the law on $[0,1]$, and the compact bound below gives $3e\le1$.
+
+\lean{\file{Recursion} and \file{Consequences} prove the finite estimates after clearing positive denominators. The inputs are the rotation factor, its projection identities, spectral data and existence of the iterated limit. The geometric classification in Section~\ref{sec:metric} below is a written argument.}
+
+\section{From sumsets to truncated moments}
+
+We give the calculation for an arbitrary real profile $g$ on $K$. Use $m=\int g$, $V=\int g^2$ and $R_g(t)=\int g(x)g(x+t)\dd\mu(x)$. Both $D=1-R_g$ and $D=1-|R_g|$ are continuous, nonnegative and subadditive. Continuity follows by translation in $L^2$. For subadditivity integrate
+\[
+ 1-ac\le (1-ab)+(1-bc),\qquad |a|,|b|,|c|\le1.
+\]
+It is enough to check the vertices of the cube by separate affinity. For the absolute version choose the two relative signs to make both shorter correlations nonnegative.
+
+Write $b(v)=\mu\{D\le v\}$ and $B_p(v)=\int(v-D)_+^p$ for integers $p\ge1$. When $b(v)<1$ and $0\le u\le v$,
+\[
+ b(u)+b(v-u)\le b(v),\qquad 2B_1(v)\le v b(v).
+\]
+The first inequality follows from subadditivity and the connected
+\href{https://doi.org/10.1007/BF01186598}{Kneser bound}. Integrate in $u$ for the second. Zero-mass summands are covered by monotonicity.
+
+Here is a direct proof of the required sumset bound. Suppose $A+B\subset S$ with $A,B,S$ Borel, $\mu(S)<1$ and both summands of positive measure. Some translate $B-t$ has intersection with $A$ of measure $\mu(A)\mu(B)$, by continuity of the overlap, its average and connectedness. Replace the summands by
+\[
+ C=A\cup(B-t),\qquad E=(A\cap(B-t))+t.
+\]
+The sum of their measures is unchanged, and $C+E\subset S$. Each summand has measure at most $\mu(S)$ by translation of the other fixed point. Hence iteration decreases the second measure by at least a factor $\mu(S)$ at each step, in the sense $\mu(E)\le\mu(S)\mu(B)$. Passing to the limit proves $\mu(A)+\mu(B)\le\mu(S)$.
+
+The estimate $2B_1(v)\le v b(v)$ also holds when $b(v)=1$ and $v\le2\int D$, since $B_1(v)=v-\int D$. On any initial interval where the estimate holds, $B_1(v)/v^2$ is increasing in the weak sense. Differentiate almost everywhere on compact subintervals of $(0,\infty)$, using absolute continuity and $B_1'=b$ almost everywhere. Since $B_{p+1}'=(p+1)B_p$, integration gives
+\begin{equation}\label{scale}
+ B_p(av)\le a^{p+1}B_p(v),\qquad 0\le a\le1.
+\end{equation}
+In particular if $D\ge\eta v$, $0\le\eta\le1$, then
+\begin{equation}\label{ratio}
+ B_{p+1}(v)\le\frac{p+1}{p+2}\,v(1-\eta^{p+2})B_p(v).
+\end{equation}
+
+\lean{\file{Split}, \file{Transform} and \file{Kneser} give the intersection argument. \file{Mesh} replaces almost-everywhere differentiation by a finite partition and a limit. \file{CapScale} and \file{Moment} prove \eqref{scale} and \eqref{ratio}.}
+
+\subsection*{Signed distance and the fourth power}
+
+Take $D=1-R_g$ and $t=2(1-|m|)$. Then $D\le t$ everywhere, by integrating $1-ab\le (1-a)+(1-b)$ after changing the common sign if necessary. Also $t\le2(1-m^2)=2\int D$. Thus the scaling estimate holds up to $t$. We have $B_1(t)=t^2/4$. Set
+\[
+ H(m)=\tfrac13-2m^2+\tfrac83|m|^3,\qquad
+ \loss(g)=H(m)-\int R_g^2.
+\]
+Since $B_2(t)=\int(t-1+R_g)^2$ and $\int R_g=m^2$, expansion gives
+$\loss(g)=t^3/6-B_2(t)$. The lower bound $D\ge1-V$ comes from Cauchy--Schwarz. Equation~\eqref{ratio} at $p=1$ now yields
+\begin{equation}\label{eq:remainder}
+ \int R_g^2+\frac{(1-V)^3}{6}\le H(m).
+\end{equation}
+For $t=0$ the profile is a constant sign and this remains true. A useful local form, for $0\le s\le t$, is
+\begin{equation}\label{prefix}
+ s^3\le 6\loss(g)+4s B_1(s).
+\end{equation}
+Indeed, split $B_2(t)=2\int_0^t B_1$ at $s$. Bound the first part using \eqref{ratio} at $s$ with $\eta=0$. On the rest use $B_1(v)\le v^2/4$. In particular equality in the fourth-power envelope forces $B_1(s)=s^2/4$.
+
+\subsection*{Absolute distance and the eighth power}
+
+For the centred $f$ take $D=1-|R|$. Continuity, connectedness and $\int R=0$ give a zero of $R$. Every open neighbourhood has positive measure, so $b(v)<1$ for $v<1$. Apply \eqref{scale} at $v=1$ and then \eqref{ratio} with $\eta=1-M$ to obtain
+\[
+ \int (|R|-a)_+^p\le(1-a)^{p+1}\int|R|^p,\qquad
+ w:=\int|R|^3\le\tfrac34(1-(1-M)^4)e
+\]
+for $0\le a\le1$. On the compact group itself, apply \eqref{eq:remainder} to $g(x)=f(x)f(x+t)$ and integrate over $t$. Its mean is $R(t)$ and its average second moment is $M^2$. Convexity gives the stronger compact estimate
+\[
+ \|f\|_{U^3(K)}^8+\frac{(1-M^2)^3}{6}+2e(1-M)^4\le\frac13.
+\]
+\lean{See \file{SharpSquare}, \file{Law}, \file{Absolute} and \file{Main}. No inverse rearrangement estimate enters these bounds.}
+
+\section{Three lags prevent vanishing horizontal energy}
+
+For $|m|\le1/2$ return to $D=1-R_g$ and put
+\[
+ A(u)=1+R_g(2u)-2|R_g(u)|.
+\]
+The real triangle inequality gives $A(u)\ge0$ and $A(u+v)\ge A(u)-4D(v)$. For the latter, the change in $R_g(u)$ is at most $D(v)$, and the change at $2u$ is at most $D(2v)\le2D(v)$. Multiplication by two preserves Haar probability, hence
+\[
+ \int A=1+3m^2-4B_1(1)\le3m^2+6\loss(g).
+\]
+Here $2B_1(1)=\int|R_g|+m^2$, and \eqref{prefix} applies because $t\ge1$. Setting $s=A(u)/4\le1/2$ gives $4B_1(s)\le\int A$. Using \eqref{prefix} again yields
+\begin{equation}\label{dou}
+ A(u)^3\le576\loss(g)+96m^2.
+\end{equation}
+
+Fix $h$ and write $U=T^h$, $F_i=F\circ U^i$, $G=F_0F_1$, $g\circ\pi=\E(G\mid K)$, $u=h\theta$ and $m_j=\int F_0F_j$. Thus $m=m_1$. For $j=1,2$, the difference between $\int G(G\circ U^j)$ and $R_g(ju)$ is at most $\int G^2-V$ by orthogonality of the residual and Cauchy--Schwarz. The middle square in $F_0F_1^2F_2$ costs at most $1-\int F^2\le1-\int G^2$. For the longer lag, insert $-F_1F_2F_3$ between $F_0$ and $F_4$ in the real triangle inequality. Consequently
+\[
+ |R_g(u)|\le|m_2|+1-V,\qquad
+ m_4\ge -1-2R_g(2u)-2(1-V).
+\]
+We claim
+\begin{equation}\label{lag}
+ \loss(g)+m_1^2+m_2^2+m_4^2\ge1/25000.
+\end{equation}
+Otherwise every $|m_j|$ displayed is below $1/150$. Equation~\eqref{eq:remainder} gives $1-V<1/16$ and \eqref{dou} gives $A(u)<2/7$. The first lag estimate makes $R_g(2u)\le2/7-1+2(1/150+1/16)$. The second then forces $m_4>1/150$, a contradiction.
+
+\lean{\file{Uniform}, \file{Factor}, \file{Steps} and \file{Obstruction} contain this argument, including the two projection errors.}
+
+\section{Averaging and the law of the correlation}
+
+For $a(h)=\int F(F\circ T^h)$ the spectral input is
+\[
+ a(h)-R(h\theta)=\int_{\mathbb S^1}z^h\dd\sigma(z)
+\]
+with $\sigma$ finite and atomless. We use the corresponding assertion for the observable $G$ at each fixed derivative lag. The residual is real. Squaring its integral and averaging gives the integral of $H^{-1}\sum_{j=1}^H(zz')^j$ under $\sigma\otimes\sigma$. This integrand is bounded by one and tends to zero except on $zz'=1$, a null set by Fubini. The mean square therefore vanishes. The average over a positive stride $k$ is bounded by $k$ times the unrestricted average up to $kH$.
+
+For a continuous bounded test on $K$, averages along the dense orbit have the same limit as their translates. For a translate by $j\theta$ the error is bounded by twice the supremum norm times $j/H$. Uniform continuity and density give the result for every translate. Integrating over the translates proves convergence to Haar measure. Applying this to the test composed with multiplication by $k$, which preserves Haar measure, proves the same result on each stride. The Lipschitz bounds on the unit interval for the first three absolute powers and Cauchy--Schwarz dispose of the mean-square error.
+
+Thus the second and third absolute moments of $a(kh)$ tend in Ces\`aro mean to $e$ and $w$, respectively. Applying the second-moment calculation to each derivative $G$ also identifies its second seminorm to the fourth power with $\int R_g^2$. Averaging the nonnegative losses $\loss(g)$ gives
+\[
+ 0\le\overline{\loss}=\delta-2e+\tfrac83 w\le\delta-2e(1-M)^4.
+\]
+The average of \eqref{lag} yields $1/25000\le\overline{\loss}+3e$. This proves \eqref{eq:a}. Multiply its second inequality by $(1-M)^4\le1$ and use its first inequality to get \eqref{eq:b}, since the squared projection error is $\int F^2-M$.
+
+For \eqref{eq:law} take $D=1-|R|$. Now $B_2(1)=e$, $B_3(1)=w$. Set $E=s^3e-B_2(s)\ge0$. Split $w/3=\int_0^1 B_2$ at $s$, using \eqref{ratio} on the first piece and \eqref{scale} on the second. We find
+\[
+ w/3\le s B_2(s)/4+(1-s^4)e/4,\qquad 2sE\le 2e-\tfrac83w\le\delta.
+\]
+Since $3B_2(s)\le2sB_1(s)\le s^2 b(s)$, the lower estimate is
+$b(s)\ge3se-3E/s^2$. On $\{D\le s\}$ expand the square at $s+h$. This gives
+\[
+ B_2(s)+2h B_1(s)+h^2 b(s)\le B_2(s+h)\le (s+h)^3 e,
+\]
+so $h^2(b(s)-3se)\le h^3e+(1+3h/s)E$. These two inequalities imply \eqref{eq:law} including possible atoms at the threshold.
+
+\lean{The spectral average is in \file{Wiener}, and rotation sampling in \file{Orbit} and \file{Residual}. See \file{CapSecond}, \file{Tails} and \file{LimitLaw} for the distribution function.}
+
+
+\subsection*{An integrated error, including the endpoints}
+
+For any one-Lipschitz test $q$ on $[0,1]$, a written consequence of \eqref{eq:law} is
+\[
+ \left|\int q(|R|)-(1-3e)q(0)-3e\int_0^1 q(u)\dd u\right|
+       \le9\delta^{1/3}.
+\]
+To see this, integrate the derivative of $q$ against the tail difference. It suffices to bound the integral of $|b(s)-3se|$ on $(0,1)$. The case $\delta=0$ follows directly from \eqref{eq:law}. Set $t=\delta^{1/3}$ and $a=\delta^{1/4}$. If $t\ge1/9$ the oscillation bound suffices. Otherwise $a<1/2$. On $[a,1-2t]$, take $h=t s^{-1/3}$. It lies below $s$ by the definition of $a$, and below $1-s$ by considering $s\le1/2$ and $s>1/2$ separately. The integrand is at most $(7/3)t s^{-1/3}$ since $e\le1/3$, and the contribution is at most $7t/2$. At $s=a$ the same estimate gives $b(a)\le(10/3)a$. On $(0,a)$ monotonicity therefore bounds the contribution by $(10/3)a^2\le(10/3)t$. The remaining interval costs at most $2t$. Summing proves the estimate.
+
+\section{The sharp constant for a semicircle comparison}
+
+Let $U$ preserve probability, let $\phi\circ U=\phi+\beta$ modulo one and put $S=(-1)^{\lfloor2\phi\rfloor}$. Write $F_j=F\circ U^j$ and $S_j=S\circ U^j$. This comparison does not require centring. We claim
+\begin{equation}\label{eight}
+ 1-4\big|\!\int F_0F_2\big|-\int F_0F_4\le 8\int|F_0F_1-S|.
+\end{equation}
+The left side can in particular be decreased by taking an absolute value on the last integral, as in Lemma~2.4 of the paper.
+
+Choose a nearest integer $k$ to $2\beta$ and let $u=(-1)^k$. In two consecutive transitions at least one sign product is $u$. After removing the integer increment, the residual step has size at most $1/2$. Two consecutive crossings in that direction are impossible for the half-open intervals. Thus $S_1 S_2=u$ or both $S_0 S_1=u$ and $S_2 S_3=u$.
+
+Put $d_j=1-S_j F_j F_{j+1}\ge0$. The real triangle inequality yields
+$1-S_jS_{j+1}F_jF_{j+2}\le d_j+d_{j+1}$. We have pointwise
+\[
+ 1-u(F_0F_2+2F_1F_3+F_2F_4)-F_0F_4\le2\sum_{j=0}^3 d_j.
+\]
+Indeed, if the middle pair is preferred, use the double-step estimate there twice and $1+u(F_0F_2+F_2F_4)+F_0F_4\ge0$. Otherwise use the two outside double steps, the inequality $1-u(F_0F_2+F_2F_4)+F_0F_4\ge0$, and $1+uF_1F_3\ge0$. Integration and stationarity prove \eqref{eight}.
+
+For sharpness, use the following signs on consecutive fortieths of the unit circle, starting at zero,
+\begin{center}
+\texttt{++++++++-+++-+--+-++-+---+--++--++++----}
+\end{center}
+with $\phi(x)=2x$ and step $1/10$. The two discordant sectors give an $L^1$ error $1/10$. The two correlations at steps $2$ and $4$ are $0$ and $1/5$, so equality holds. To centre this example, split every sector in half and reverse the signs on subintervals whose zero-based index is $3$ modulo $8$. The multiplier is invariant under the step and the new mean is zero. The original sums on the four residue classes modulo $4$ were $0,6,0,0$, so the two copies of the only unbalanced class now cancel. Take irrational steps tending to $1/10$. Translation is continuous in $L^1$, all these irrational rotations are totally ergodic, and the ratio tends to eight. This also proves sharpness under the centring and sign restrictions.
+
+\lean{\file{LocalSign}, \file{Half} and \file{FourTimes} prove the estimate. \file{Equality} proves the forty-sector sums exactly. The centred modification and the passage to irrational steps above are separate. The accompanying script checks the centred construction and nine rational perturbations.}
+
+\section{Rigidity of the extremal metric}\label{sec:metric}
+
+We give a geometric route to the equality assertions. This section is a proposed written proof for review. Its starting points, full energy and the exact interior laws, are checked in Lean.
+
+\begin{lemma}\label{metric}
+Let $G$ be compact, connected, metrizable and abelian with a compatible translation-invariant metric $d$. Write $B(v)$ for the open ball of radius $v$ about zero. If Haar probability gives $B(v)$ measure $cv$ for every $0<v<a$, where $c>0$, then $G$ is a circle of circumference $P=2/c$ in local length coordinates. Moreover
+\[
+ \min(d(0,x),a)=\min(\operatorname{dist}_{\RR/P\ZZ}(0,x),a)
+\]
+in these coordinates.
+\end{lemma}
+
+\begin{proof}
+For $s+t<a$, $B(s)+B(t)\subset B(s+t)$ and the measures agree by the connected sumset inequality. The sum is dense in $B(s+t)$ since every nonempty open set has positive measure. If $d(0,x)=l<a$, take $s=t$ decreasing to $l/2$ from above. Approximation by sums and compactness give an exact midpoint. Translation and repeated bisection, followed by completion, produce an isometric path of length $l$ from zero to $x$. Indeed the endpoint distance equals the full sum of the dyadic step lengths, forcing all subpath distances.
+
+Choose such a path of length $2v\in(0,a)$ and translate its midpoint to zero. Such lengths exist by connectedness and the ball law. Its compact image $I$ lies in the closed ball of radius $v$, of mass $cv$ by continuity of the law. The open $\epsilon$-neighbourhood of $I$ contains disjoint open $\epsilon$-balls centred at points of $I$ spaced $2\epsilon$ apart. Their combined mass tends to $cv$. Continuity from above gives $\mu(I)=cv$, so $I$ contains the open ball by full support. Hence the interior arc parametrizes that open ball isometrically.
+
+Write $\gamma:(-v,v)\to B(v)$ for this parametrization with $\gamma(0)=0$. For $|u|<v/4$, translation by $\gamma(u)$ on the smaller interval $(-v/2,v/2)$ is an isometry into $(-v,v)$. Its expression in the chart is $s\mapsto u\pm s$. The sign is positive at $u=0$ and cannot change by continuity at any fixed nonzero $s$. Thus $\gamma$ is locally additive. Extend it to a homomorphism $\RR\to G$ by $x\mapsto n\gamma(x/n)$ for sufficiently large $n$. A common subdivision proves independence of $n$, and simultaneous subdivision proves additivity. This map is open by the local chart. Its image is all of $G$ by connectedness, and its kernel is discrete and nonzero, since otherwise $G$ would be homeomorphic to $\RR$. Thus $G=\RR/P\ZZ$ and small ball masses give $P=2/c$.
+
+Subdivision of an ordinary circle arc gives $d$ at most its length. If $d(0,x)<a$, the path from the first paragraph has that same length in local circle coordinates, so the shorter circle arc has length at most $d(0,x)$. These two comparisons prove the formula.
+\end{proof}
+
+\subsection*{Fourth-power equality}
+
+A nonconstant extremizer in \eqref{eq:remainder} with $\int R_g^2=H(m)$ is a sign by the energy loss. For $D=1-R_g$, \eqref{prefix} at equality gives $B_1(s)=s^2/4$ up to $t=2(1-|m|)$. Its right and left derivatives give both closed and open ball masses $s/2$ for $0<s<t$. The zero subgroup of $D$ consists of translations preserving $g$ in $L^2$. Quotienting by it gives a compatible metric, by the triangle inequality, continuity and compactness. The function descends almost everywhere by averaging over this subgroup and Fubini. Lemma~\ref{metric} now gives a circle of circumference four. In unit-circle coordinates $R_g(u)=1-4|u|$ near zero.
+
+We spell out why this determines the sign. For signs the $L^1$ change under a translation is $1-R_g(u)$. A bound by $C|u|$ near zero implies bounded variation. Indeed integrate the difference quotient against a smooth periodic test of supremum norm at most one and pass to the derivative of the test. The distributional variation is at most $C$. Equivalently, convolution with smooth approximate identities gives the same uniform variation bound. Taking the limit at Lebesgue points shows that the number of successive alternating signs in cyclic order is bounded by $C/2$. A nonconstant such sign therefore has finitely many jumps, say $2q$, and agrees almost everywhere with a step function. For a sufficiently short positive translation its $L^1$ change is exactly $4qu$. Here $q=1$, so the positive set is an arc. Conversely an arc of any prescribed mean has this signed ball law up to $t$ and gives equality by integrating it.
+
+\subsection*{Eighth-power equality}
+
+Theorem~\ref{main} gives $F=f\circ\pi$ almost everywhere, $f$ a sign and $e>0$. For $D=1-|R|$, the ball law is $cs$ for $0<s<1$, $c=3e$. Indeed \eqref{eq:law} at zero deficit holds for arbitrarily small $h$, and open balls follow by taking limits. Let $H$ be the subgroup preserving $f$ up to sign, and $H_+$ the subgroup preserving it. Both are closed by continuity in $L^2$, and $H$ is the zero set of $D$. Apply Lemma~\ref{metric} on $K/H$ with $a=1$. If $H=H_+$ then $R$ descends to this circle, is positive throughout the connected open ball of radius one, and vanishes outside it. This contradicts $\int R=0$. Hence $[H:H_+]=2$.
+
+The connected group $K/H_+$ is a double cover of the circle. Indeed the quotient by a finite kernel is a local homeomorphism, by taking a neighbourhood disjoint from its translate by the nonidentity kernel element. Lifting the real line parametrization through this cover from the identity gives a continuous homomorphism by uniqueness of lifts. It is locally open and hence surjective. Its period is twice that downstairs because the kernel of the covering has order two. Thus $f$ descends to a sign on a circle with $f(x+1/2)=-f(x)$ in normalized coordinates.
+
+Near zero we have $R(u)=1-4|u|/c$. The bounded variation argument gives $2q$ jumps, with $c=1/q$. Exactly $q$ jumps occur in a half-turn starting away from jumps, so $q$ is odd. If $q>1$, at $u_0=1/(4q)$ the correlation falls to zero and remains zero on a nonempty interval to the right by Lemma~\ref{metric}. Thus $R''$ has an atom of mass $4q$ at $u_0$. On the other hand, writing the distributional derivative of the sign as $\sum_j a_j\delta_{x_j}$, $a_j=\pm2$, differentiation of the autocorrelation gives
+\[
+ R''=-\sum_{i,j}a_i a_j\delta_{x_j-x_i}.
+\]
+Half-translation pairs the ordered pairs at each displacement without fixed points, reversing both jumps. Every atom is therefore an integer multiple of eight. This contradicts odd $q$. So $q=1$ and the sign is a semicircle lifted by a character.
+
+Finally a semicircle sign has $R$ triangular and $|R|$ uniform. Each derivative at displacement $u$ is an arc sign in the doubled coordinate, since the two disagreement intervals are translates by half a turn. Thus the fourth-power bound is attained for every derivative and the third-moment inequality is an equality. Integration proves $L=1/3$.
+
+\medskip
+\noindent{\small\color{ink}\textsf{Scope.} This note addresses exact rigidity and concentration on the horizontal factor. Uniform stability towards a single character in a varying group requires an additional argument. The module links point to the \href{\repo/tree/8062d7175337e28f584f46882ccc093320eb0d9c}{proof revision}. The \href{\repo/blob/8062d7175337e28f584f46882ccc093320eb0d9c/docs/findings.md}{research log} records the outstanding parts of the article.}
+\end{document}

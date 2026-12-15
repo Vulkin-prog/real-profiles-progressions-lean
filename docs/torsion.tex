@@ -1,0 +1,272 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={Which fifth-torsion shifts give the best bound?}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Real profiles}\fancyhead[R]{\small\color{sea}Optimal fifth-torsion averages}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/real-profiles-progressions-lean}
+\newcommand{\file}[1]{\href{\repo/blob/HASHHERE/RealProfiles/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\gain}{\lambda_r}
+\newcommand{\al}{\alpha_r}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\DOI}{\href{https://doi.org/10.5281/zenodo.24443242}{Pouly, \emph{Sharp inequalities and stability for real profiles on arithmetic progressions}}}
+\begin{document}
+\begin{center}
+ {\Large\bfseries\color{ink} Which fifth-torsion shifts give the best bound?\par}
+ \medskip
+ {\small Research note for Brice Pouly \quad$\cdot$\quad Drafted by OpenAI Codex (GPT-6)}
+\end{center}
+
+\noindent Choosing each phase increment independently among the four nonzero fifths of a turn leaves a positive correlation on the second Walsh level. Permitting some increments to vanish removes it. Choosing the increments jointly makes every nonconstant level \emph{equally negative}. We determine the best guaranteed gain of this averaging method in each dimension.
+
+This note extends Theorem~9.3 of \DOI. The finite input is the paper's Proposition~9.2. We recall the argument for its transfer below. The new optimization begins after that step.
+
+\section{The improvement}
+
+Let $K$ be a compact connected metrizable abelian group with Haar probability. Write $K[5]=\{x:5x=0\}$. For a tuple $z\in[-1,1]^7$ define
+\[
+ D_+(z)=\tfrac14(2-z_0z_2z_4z_6-z_0z_1z_2z_3-z_3z_4z_5z_6+z_1z_5).
+\]
+For measurable profiles $h_i:K\to[-1,1]$ with $\int h_1=\int h_5=0$, set
+\[
+ d=\int_{K^2}D_+\big((h_i(x+it))_{i=0}^6\big)\dd x\dd t.
+\]
+This number is nonnegative by separate affinity and the sign case. Let $\chi:K\to\TT^r$ be a homomorphism given by continuous characters, $r\ge1$, mapping $K[5]$ onto $\TT[5]^r$. Put $s=1$ on the first half of the unit circle and $s=-1$ on the second. Take
+\[
+ h_3(x)=B\big((s(\chi_j(x)+\theta_j))_{j=1}^r\big),
+ \qquad B:\{-1,1\}^r\longrightarrow[-1,1].
+\]
+Denote the mean and second moment of $B$ on independent uniform signs by $\mu,v$. Write $m$ for the largest odd integer at most $r$ and put
+\[
+ \al=\frac{2^m(3/8)^r+(-1/4)^r}{2^m+1},\qquad
+ \gain=\frac{\al}{1-\al}.
+\]
+\begin{theorem}\label{main}
+Under the hypotheses above,
+\begin{equation}\label{result}
+ d\ge\max\left(0,\frac7{300}-\frac2{15}\mu^2
+                      +\frac2{15}\gain(v-\mu^2)\right).
+\end{equation}
+The coefficient $\gain$ is optimal for averaging the shift inequalities of Proposition~9.2 using only these two moments and nonnegativity of the Walsh masses. Even for real bounded $B$ no larger coefficient yields the corresponding uniform estimate on the averaged noise term.
+\end{theorem}
+Further estimates may be possible for the full defect. We make no assertion that equality must be attained in \eqref{result}. In particular the two centred margins $9/500$ from the fixed average of the paper and $7/300$ for odd profiles are both implied for every centred profile. The latter improves strictly when $v>0$.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{c|ccc}
+$r$ & $\al$ & $\gain$ & margin when $\mu=0,\ v=1$\\ \hline
+1&$1/6$&$1/5$&$1/20$\\
+2&$11/96$&$11/85$&$69/1700$\\
+3&$13/288$&$13/275$&$163/5500$\\
+4&$83/4608$&$83/4525$&$2333/90500$
+\end{tabular}
+\end{center}
+
+\section{What a translation tests}
+
+For completeness, write $C(u)=\int h_3(x)h_3(x+u)\dd x$. For each nonzero $\tau\in K[5]$, the input is
+\begin{equation}\label{input}
+ d\ge\frac7{300}-\frac2{15}\,\frac{C(\tau)+C(2\tau)}2 .
+\end{equation}
+Here are the normalizations behind this step. In seven sign tables on $\mathbb F_5$, let $N$ count the defects among the 25 pairs $(x,t)$ and $n$ count negative products of the two anchors. If $S$ is the sum of the five central signs, the finite inequality is $6N+n+S^2\ge21$. The exact minima of $6N+n$ at $S^2=25,9,1$ are $0,12,20$. The two exhaustive programs and the table comparisons are described in the \href{\repo/blob/8062d7175337e28f584f46882ccc093320eb0d9c/docs/diagnostics.json}{replay report}.
+
+Sample each entry of real tables independently as a sign with the prescribed mean. The defect and anchor product keep their means. The expected squared central sum acquires the additional term $\sum_j(1-f_3(j)^2)$. Apply the resulting inequality to $f_i(j)=h_i(x+it+j\tau)$ and average over $x,t$. Each translated defect has mean $d$, and the anchor product has mean zero because the determinant four map $(x,t)\mapsto(x+t,x+5t)$ is onto. The averaged squared central sum, including the sampling correction, is
+\[
+ 5+10C(\tau)+10C(2\tau).
+\]
+Substituting $\E n=25/2$ into the finite inequality gives \eqref{input}.
+
+The coordinates $\chi_j$ are jointly uniform. Indeed an integral relation would, after removal of common factors of five, contradict surjectivity on $K[5]$. Removal is legitimate because the dual of a connected group is torsion free. For each $u\in\mathbb F_5^r\setminus\{0\}$ take a lift $\tau$ with $\chi(\tau)=u/5$. The Walsh expansion
+\[
+ B(\epsilon)=\sum_{S\subseteq[r]} b_S\prod_{j\in S}\epsilon_j,\qquad
+ w_k=\sum_{|S|=k} b_S^2
+\]
+has $w_0=\mu^2$, $\sum w_k=v$. See also
+\href{https://doi.org/10.1017/CBO9781139814782}{O'Donnell, \emph{Analysis of Boolean Functions}, Section 2.4}. Different supports have zero cross expectation after translating, since a coordinate appearing once has zero mean. In a single coordinate the three correlations for $0,\pm1/5,\pm2/5$ are $1,1/5,-3/5$, and doubling interchanges the last two.
+
+The quick gain already follows here. Independently choose a zero increment with probability $1/6$, and otherwise a uniform nonzero increment. Each of the two single-coordinate correlations has mean zero. Before conditioning, every nonempty support therefore contributes zero on average. Discard the all-zero vector of mass $6^{-r}$, which contributes one on every support. This gives \eqref{result} with $1/(6^r-1)$ in place of $\gain$, strictly positive in all dimensions.
+
+\subsection*{Why two coordinates are instructive}
+
+Choose a uniform single active coordinate with probability $2/17$ and two active coordinates of opposite types with probability $15/17$. A singleton then has correlation $(2/17)(2/5)+(15/17)(-1/5)=-11/85$. The pair has correlation $(2/17)(-1/5)+(15/17)(-3/25)=-11/85$. Symmetrizing made the same test work for a dictator and for parity. Higher dimensions require a simultaneous version of this balancing.
+
+\section{Three linear factors}
+
+Use an indeterminate $z$ and write
+\[
+ C_0=1+z,\qquad A=1+z/5,\qquad E=1-3z/5 .
+\]
+Let $i$ coordinates have the first nonzero type and $j$ the second, with the rest fixed. Average over their placements, then average the shift with its double. Every support of size $s$ has the same expected product, namely the coefficient of $z^s$ in
+\begin{equation}\label{poly}
+ P_{ij}(z)=C_0^{r-i-j}(A^i E^j+A^j E^i)/2
+\end{equation}
+divided by $\binom rs$. This follows by summing the products over all choices of the $s$ coordinates.
+
+Normalize by $C_0^r$ and put $y=E/C_0$. Then
+\[
+ a=A/C_0=(1+y)/2,\qquad x=1/C_0=(3+5y)/8,\qquad
+ H_{ij}(y)=(a^iy^j+a^jy^i)/2.
+\]
+Our aim is to express $x^r$ as a convex combination of $1$ and the $H_{ij}$ with $1\le i+j\le r$, assigning the largest possible mass to $1$. Multiplying back by $C_0^r$ will give a constant polynomial, hence zero on all the nonconstant levels before conditioning.
+
+For a linear functional $L$ on polynomials of degree at most $r$, we will prove
+\begin{equation}\label{dual}
+ L(x^r)\ge\al L(1)
+\end{equation}
+whenever $L$ is nonnegative on the following $r$ tests,
+\[
+ H_{kk}\ (1\le 2k\le r),\qquad
+ H_{k+1,k}\ (k\ge1,\ 2k+1\le r),\qquad H_{m0}.
+\]
+These tests together with $1$ form a basis. In fact the two evaluations at $y=0,-1$ separate $1$ and $H_{m0}$, since the latter takes values $2^{-m-1}$ and $-1/2$, and all other tests vanish at both points. The remaining tests have distinct degrees $2,\ldots,r$ and nonzero leading coefficients. They are therefore independent. The statement \eqref{dual} is precisely nonnegativity of the coefficients of $x^r-\al$ on those tests, with zero coefficient of $1$ as shown next.
+
+\section{The obstruction at two points}
+
+Define the endpoint functional
+\[
+ \Lambda(P)=\frac{2^mP(0)+P(-1)}{2^m+1}.
+\]
+We have $\Lambda(1)=1$, $\Lambda(x^r)=\al$ and $\Lambda(H_{m0})=0$. Every mixed type vanishes at both endpoints. For the remaining pure types,
+\[
+ \Lambda(H_{n0})=\frac{2^{m-n}+(-1)^n}{2(2^m+1)}\ge0,\qquad 1\le n\le r,
+\]
+since each odd $n$ is at most $m$. This already proves the upper bound on the removable mass and identifies the constant coefficient in the basis. To prove \eqref{dual}, replace $L$ by $L-L(1)\Lambda$. This preserves the required test values, and now $L(1)=0$.
+
+\lean{\file{Torsion} and \file{Balanced} compute the endpoint values. \file{Design} proves the optimal universal inequality. The formal linear tests act on real functions of $y$. Only polynomials of degree at most $r$ occur in the final hypotheses and conclusion. A polynomial test extends linearly, for example by first interpolating at $r+1$ distinct real points.}
+
+\section{Positivity in every dimension}
+
+Write $D=ay$ and $M=(a+y)/2$. Thus $H_{kk}=D^k$, $H_{k+1,k}=MD^k$. Work with the adjusted functional for which $L(1)=0$. Set
+\[
+ f_k=L(D^k),\quad g_k=L(MD^k),\quad F_{n,k}=L(x^nD^k).
+\]
+Every displayed test of degree at most $r$ is available. In particular $f_k\ge0$ for $k\ge0$ and $g_k\ge0$ for $k\ge1$ in range. Only $g_0$ can have either sign.
+
+We first use the pure test to pay for this possible negative term. Let
+\[
+ W_{0,k}=0,\quad W_{1,k}=g_k,\quad
+ W_{n+2,k}=W_{n+1,k}+2W_{n,k+1}.
+\]
+Then $W_{n,k}\ge0$ for $k\ge1$, and $W_{n,0}$ is nondecreasing for $n\ge1$. The same recurrence holds for
+\[
+ Y_{n,k}=L\left(\big(2^m(-y)^n-(1+y)^n\big)D^k\right)
+\]
+because both $-y$ and $1+y$ satisfy $z^2=z+2D$. Direct expansion gives
+\[
+ Y_{0,k}=(2^m-1) f_k,\qquad
+ Y_{1,k}=\frac{2^m-2}{3}f_k-\frac{4(2^m+1)}3g_k.
+\]
+The recurrence preserves these lower bounds in the form
+$Y_{n,k}\ge-4(2^m+1)W_{n,k}/3$. Since $m$ is odd,
+\[
+ Y_{m,0}=-2^{m+1}L(H_{m0})\le0.
+\]
+This forces $W_{m,0}\ge0$, hence $W_{r,0}\ge0$.
+
+It remains to compare the recurrence for $F$ with the one for $W$. The identities
+\[
+ x=1/6+5M/6,\qquad x^2=x/8+3/32+25D/32
+\]
+give
+\begin{align*}
+ F_{0,k}&=f_k,\qquad F_{1,k}=f_k/6+5g_k/6,\\
+ F_{n+2,k}&=F_{n+1,k}/8+3F_{n,k}/32+25F_{n,k+1}/32.
+\end{align*}
+Define $b_0=0,\ b_1=5/6,\ b_{n+2}=b_{n+1}/8+3b_n/32$. These numbers are nonnegative. For $n\ge1$ we have $b_{n+1}\le b_n$, since $b_{n-1}\le8b_n$ and $1/8+24/32<1$. We claim
+\begin{equation}\label{ind}
+ F_{n,k}\ge b_n W_{n,k}\qquad(n+2k\le r).
+\end{equation}
+The first two cases follow from $f_k\ge0$. In the induction step the difference between the recurrence applied to the proposed bounds and the proposed bound at $n+2$ is
+\[
+ \left(\frac{25}{32}b_n-2b_{n+2}\right) W_{n,k+1}
+   -\frac3{32} b_n(W_{n+1,k}-W_{n,k}).
+\]
+For $n=0$ this is zero. For $n\ge1$ the last difference of $W$'s is at most $2W_{n,k+1}$, since $W_{n-1,k+1}\le W_{n,k+1}$. Also $b_{n+2}\le7b_n/32$. The whole display is at least $5b_n W_{n,k+1}/32\ge0$, proving \eqref{ind}. Taking $n=r$, $k=0$ gives $L(x^r)\ge0$ for the adjusted functional as required.
+
+\lean{\file{Walk}, \file{TransferMatrix}, \file{DualWalk} and \file{TwoRows} prove these comparisons with finite degree bounds. \file{Balanced} assembles the positivity statement without a search over dimensions.}
+
+\section{From coefficients to the sharp guarantee}
+
+We have proved
+\[
+ x^r=\al+\sum_{i,j} p_{ij}H_{ij}
+\]
+on the stated basis with $p_{ij}\ge0$. Indeed, applying \eqref{dual} to each coordinate functional for the nonconstant basis vectors gives its coefficient. Applying $\Lambda$ gives the constant. Evaluation at $y=1$ gives $\sum p_{ij}=1-\al$. The number $\al$ is in $(0,1)$, directly from its formula and $m\ge1$.
+
+Thus we can select a nonzero shift type with probabilities $p_{ij}/(1-\al)$ and permute coordinates uniformly. The doubling average is already included in $H_{ij}$. Multiplying the identity by $C_0^r$ gives
+\[
+ \sum_{i,j}\frac{p_{ij}}{1-\al}P_{ij}(z)
+       =\frac{1-\al(1+z)^r}{1-\al}.
+\]
+Every nonempty support therefore has expected product $-\gain$. The averaged correlation is $\mu^2-\gain(v-\mu^2)$ and \eqref{input} proves Theorem~\ref{main}.
+
+The implementation in \file{Margin} uses the equivalent linear test
+\begin{align*}
+ L(P)={}&(d-7/300)P(1)\\
+ &+\frac2{15}\sum_{s=0}^r
+ \frac{w_s}{\binom rs}[z^s]\Big((1+z)^r P\big((1-3z/5)/(1+z)\big)\Big).
+\end{align*}
+Equation~\eqref{input} gives $L(H_{ij})\ge0$. Its two remaining inputs are $L(1)=d-7/300+2v/15$ and $L(x^r)=d-7/300+2\mu^2/15$. Substituting these values into \eqref{dual} gives \eqref{result}. In Lean these test inequalities and evaluations are explicit hypotheses. The Walsh construction above supplies the bridge to the original paper.
+
+\subsection*{Optimality with nonnegative Walsh masses}
+
+The endpoint functional also rules out simultaneous improvement by a distribution that assigns \emph{different} negative correlations to different levels. For $s=0,\ldots,r$ define
+\[
+ q_s=\binom rs\Lambda\left(\big(5(1-y)/8\big)^s x^{r-s}\right).
+\]
+These numbers sum to one by the binomial theorem. We have $q_0=\al$. For all $s$, $\ q_s\ge0$, since the two terms in the numerator, after factoring out $5^s/8^r$, add to $2^m3^{r-s}+(-1)^{r-s}2^r$. If $r-s$ is odd, then $3^{r-s}\ge3$ and $m\ge r-1$.
+
+For a type $(i,j)$ write $c_s=[z^s]P_{ij}(z)/\binom rs$. Undoing the normalization, $H_{ij}=\sum_s \binom rs c_s(5(1-y)/8)^s x^{r-s}$. Therefore
+\[
+ \sum_{s=1}^r\frac{q_s}{1-\al} c_s
+    =\frac{\Lambda(H_{ij})-\al}{1-\al}\ge-\gain.
+\]
+Give each nonempty support $S$ squared Walsh coefficient proportional to $q_{|S|}/\binom r{|S|}$, with zero constant coefficient. For any placement of any type, the correlation divided by the variance is the displayed sum, since all supports of a given size have equal weight. The function is a finite Walsh polynomial and can be rescaled to take values in $[-1,1]$ while retaining a positive variance and the same ratio. No choice of nonzero translation improves the guarantee for this example. This argument concerns the shift certificate. It gives no lower obstruction for methods using more information on the other six functions.
+
+\lean{\file{DualWeights} verifies the required signs, and \file{Design} the universal converse. The identification with Walsh weights, the construction of a bounded test function, and the coordinate-basis interpretation are written arguments.}
+
+\clearpage
+\section{Recovery and checks}
+
+In dimension three the criterion needs three types. A particularly simple choice of the conditional probabilities is
+\[
+ \Pp\{(1,1)\}=\frac{21}{55},\qquad
+ \Pp\{(2,1)\}=\frac{27}{55},\qquad
+ \Pp\{(3,0)\}=\frac7{55}.
+\]
+Each nonempty level then has correlation $-13/275$. These probabilities include the average with the doubled translation and uniform placement. For a centred real function of variance $v$ they certify the margin $7/300+(26/4125)v$.
+
+The coefficients can be generated over the rationals without a linear optimizer. The pure weight is $p_{m0}=2(\al-(-1/4)^r)$ by evaluation at $-1$. Subtract it and the constant from $x^r$. In descending order $n=r,\ldots,2$, cancel the leading coefficient by subtracting a multiple of $H_{\lceil n/2\rceil,\lfloor n/2\rfloor}$. The remaining polynomial has degree at most one and vanishes at $0,-1$.
+
+The \href{\repo/blob/8062d7175337e28f584f46882ccc093320eb0d9c/scripts/diagnostics.py}{verification script} uses rational arithmetic through dimension 64. Through dimension 12 it also returns to the original variable $z$ and checks all nonempty supports by degree. The first eight dimensions have their individual sampling probabilities in the \href{\repo/blob/8062d7175337e28f584f46882ccc093320eb0d9c/docs/diagnostics.json}{tables}. The proofs by recurrence hold for unrestricted finite $r$.
+
+\medskip
+\noindent{\small\color{ink}\textsf{Scope.} Module links identify the \href{\repo/tree/8062d7175337e28f584f46882ccc093320eb0d9c}{checked proof revision}. The six archived enumeration runs are external computational evidence. The \href{\repo/blob/8062d7175337e28f584f46882ccc093320eb0d9c/docs/findings.md}{research log} distinguishes them from the Lean results and records the remaining work on the paper.}
+\end{document}
