@@ -9,6 +9,13 @@ A Lean 4 project for Brice Pouly's [paper](https://doi.org/10.5281/zenodo.244432
 - [The four-step estimate](RealProfiles/FourTimes.lean) improves the constants 19 and 12 to **8** for every real profile. [A forty-sector example](RealProfiles/Equality.lean) gives exact equality.
 - [Optimal averaging of fifth-torsion shifts](RealProfiles/Design.lean) gives an improved [Walsh margin](RealProfiles/Margin.lean) conditional on the finite tests. The centred guarantee increases from 9/500 to at least 7/300 in every dimension.
 
+Two research notes give the arguments and identify the Lean modules at [the verified proof revision](https://github.com/Vulkin-prog/real-profiles-progressions-lean/tree/8062d7175337e28f584f46882ccc093320eb0d9c).
+
+| Note | Files |
+|---|---|
+| Real correlations near the cubic bound | [PDF](docs/correlations.pdf) · [TeX](docs/correlations.tex) |
+| Which fifth-torsion shifts give the best bound? | [PDF](docs/torsion.pdf) · [TeX](docs/torsion.tex) |
+
 The [research log](docs/findings.md) separates Lean results from the written arguments, external computations and pending parts. See the [27 source statements](docs/concordance.md) and [release digests](docs/source.json).
 
 ## Reproducibility
